@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="omarFavBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F18" />
+      <stop offset="100%" stop-color="#06080D" />
+    </linearGradient>
+    <linearGradient id="omarFavBlade" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#DCE4F0" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+    <linearGradient id="omarFavCore" x1="23" y1="28" x2="41" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BCFF60" />
+      <stop offset="55%" stop-color="#5EEAD4" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#omarFavBg)" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" />
+  <path d="M48 12H22L12 22V42L20 34V25L25 20H41L48 12Z" fill="url(#omarFavBlade)" />
+  <path d="M16 52H42L52 42V22L44 30V39L39 44H23L16 52Z" fill="url(#omarFavBlade)" fill-opacity="0.9" />
+  <path d="M27 28.5H41L37 35.5H23L27 28.5Z" fill="url(#omarFavCore)" />
+</svg>

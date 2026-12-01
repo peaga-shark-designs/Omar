@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-PT" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OMAR. — Creative Developer & Digital Product Builder</title>
+    <meta
+      name="description"
+      content="Portefólio profissional de OMAR. Entre código, criatividade e estratégia: sistemas empresariais, software, branding e direção criativa em Portugal."
+    />
+    <meta name="author" content="OMAR." />
+    <meta name="theme-color" content="#06080D" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OMAR." />
+    <meta property="og:title" content="OMAR. — Creative Developer & Digital Product Builder" />
+    <meta
+      property="og:description"
+      content="Entre código, criatividade e estratégia, transformo conceitos em projetos digitais com identidade própria — de sistemas empresariais a marcas com movimento."
+    />
+    <meta property="og:locale" content="pt_PT" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="OMAR. — Creative Developer & Digital Product Builder" />
+    <meta
+      name="twitter:description"
+      content="Entre código, criatividade e estratégia, transformo conceitos em projetos digitais com identidade própria."
+    />
+
+    <!-- Typography: Satoshi & General Sans (Fontshare) + Plus Jakarta Sans, Manrope & JetBrains Mono (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&f[]=general-sans@400,500,600,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Structured Data (Confirmed facts only) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "OMAR.",
+        "jobTitle": "Creative Developer & Digital Product Builder",
+        "description": "Creative Developer, Digital Product Builder, Technology & Business Innovation.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "PT"
+        },
+        "sameAs": ["https://github.com/Dev-Cmd563"]
+      }
+    </script>
+
+    <!-- Initial Theme Resolution (Dark mode primary identity unless user explicitly saved light) -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('omar-theme');
+          var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-[#BCFF60] selection:text-[#06080D]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
